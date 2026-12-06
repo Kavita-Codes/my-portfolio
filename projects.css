@@ -1,0 +1,154 @@
+.projects-section {
+    background-color: var(--bg-dark);
+    padding: 60px 16px;
+}
+
+.projects-container {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.projects-title {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    color: var(--white);
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.purple-text {
+    color: var(--purple);
+}
+
+.projects-subtitle {
+    font-size: 15px;
+    color: color-mix(in srgb, var(--white) 65%, var(--bg-dark));
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.project-card {
+    background-color: color-mix(in srgb, var(--bg-dark), var(--white) 5%);
+    border: 1px solid color-mix(in srgb, var(--bg-dark), var(--white) 12%);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.project-card:hover {
+    border-color: var(--purple);
+    transform: translateY(-4px);
+}
+
+.project-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.project-body {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.project-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--purple);
+    margin-bottom: 10px;
+    line-height: 24px;
+}
+
+.project-desc {
+    font-size: 13px;
+    line-height: 20px;
+    color: color-mix(in srgb, var(--white) 85%, var(--bg-dark));
+    margin-bottom: 14px;
+    flex: 1;
+}
+
+.project-tech {
+    font-size: 13px;
+    line-height: 19px;
+    margin-bottom: 16px;
+}
+
+.tech-label {
+    color: var(--white);
+    font-weight: 600;
+}
+
+.tech-list {
+    color: var(--purple);
+}
+
+.project-links {
+    display: flex;
+    gap: 12px;
+}
+
+.project-btn {
+    padding: 8px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.btn-github {
+    background-color: transparent;
+    color: var(--white);
+    border: 1px solid var(--purple);
+}
+
+.btn-github:hover {
+    background-color: rgba(155, 89, 182, 0.18);
+}
+
+.btn-demo {
+    background-color: var(--purple);
+    color: #ffffff;
+    border: 1px solid var(--purple);
+}
+
+.btn-demo:hover {
+    background-color: var(--purple);
+}
+
+@media screen and (min-width: 768px) {
+    .projects-section {
+        padding: 72px 24px;
+    }
+
+    .projects-title {
+        font-size: 36px;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+    }
+
+    .project-img {
+        height: 160px;
+    }
+
+    .project-body {
+        padding: 20px;
+    }
+}

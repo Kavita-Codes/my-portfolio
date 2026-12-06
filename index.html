@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <title>Kavita Chauhan - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="skills.css">
+    <link rel="stylesheet" href="projects.css">
+</head>
+<body>
+    <div class="main-container">
+        <header>
+            <div class="logo">Portfolio</div>
+            <input type="checkbox" id="menu-toggle" hidden>
+            <label for="menu-toggle" class="menu-icon">&#9776;</label>
+            <nav>
+                <a href="">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light theme">
+                <i class="bx bx-sun" aria-hidden="true"></i>
+            </button>
+        </header>
+        <main class="hero" >
+            <div class="hero-content">
+                <h3 class="greet">Hi 👋 there,</h3>
+                <h1 class="intro-name">I'm <span class="purple-text">Kavita Chauhan</span></h1>
+                <h2 class="sub-role"></h2>
+                <p class="description">
+                    I build modern full-stack web applications, secure backend systems, and AI-powered solutions using MERN, GenAI, and modern web technologies.
+                </p>
+                <div class="cta-buttons">
+                    <a href="https://drive.google.com/file/d/1SjkqqfepxMt8UT-wKvOSSLDeSQ9piqt6/view?usp=drive_link"  class="btn btn-solid" target="_blank" rel="noopener noreferrer" >Download CV</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+        </main>
+
+
+
+<section class="intro-section" id="about">
+    <div class="intro-container">
+        <h2 class="section-title">LET ME <span class="purple-highlight">INTRODUCE MYSELF</span></h2>
+
+        <div class="intro-grid">
+            <div class="intro-bio">
+                <p class="bio-para">I fell in love with coding and I have at least learnt something, I think.. 🤷‍♂️</p>
+                
+                <p class="bio-para">I have strong understanding of language like <em class="purple-highlight italic-text">Javascript and java</em></p>
+                
+                <p class="bio-para">
+                    My field of Interest's are building new <span class="purple-highlight">Web Technologies, Applications and Products</span>, 
+                    exploring <span class="purple-highlight">Cloud Technologies</span>, and solving <span class="purple-highlight">DSA problems on LeetCode</span> 
+                    to strengthen my problem-solving skills.
+                </p>
+                
+                <p class="bio-para">
+                    Whenever possible, I also apply my passion for developing products with <em class="purple-highlight italic-text">Node.js</em> 
+                    and <span class="purple-highlight">Modern Javascript Library and Frameworks</span> like <span class="purple-highlight">React.js and Next.js</span>
+                </p>
+            </div>
+
+            <div class="intro-avatar">
+                <div class="avatar-ring">
+                    <img src="logo.png" alt="Kavita Chauhan Avatar" class="avatar-img">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="connect-section">
+    <div class="connect-container">
+        <h2 class="connect-title">FIND ME ON</h2>
+        
+        <p class="connect-subtitle">Feel free to <span class="purple-highlight">connect</span> with me</p>
+
+        <div class="social-circles">
+            <a href="https://github.com/Kavita-Codes" class="social-btn" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+                <i class='bx bxl-github'></i>
+            </a>
+            
+            <a href="https://www.linkedin.com/in/kavita9/" class="social-btn" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                <i class='bx bxl-linkedin'></i>
+            </a>
+            
+            <a href="https://leetcode.com/u/kavita-ch/" class="social-btn" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                <i class='bx bx-code-alt'></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="skills-section" id="skills">
+    <div class="skills-container">
+        <h2 class="skills-title">PROFESSIONAL <span class="purple-text">SKILLSET</span></h2>
+        <div class="skills-grid" id="skillsGrid"></div>
+    </div>
+</section>
+<script src="skills.js"></script>
+
+<section class="projects-section" id="projects">
+    <div class="projects-container">
+        <h2 class="projects-title">MY RECENT <span class="purple-text">WORKS</span></h2>
+        <p class="projects-subtitle">Here are a few projects I've worked on recently.</p>
+        <div class="projects-grid" id="projectsGrid"></div>
+    </div>
+</section>
+<script src="projects.js"></script>
+
+
+
+<div class="education-section" id="education">
+    <div class="education-container">
+        <h2 class="education-title">MY <span class="purple-text">EDUCATION</span></h2>
+
+        <div class="timeline">
+            <div class="timeline-item left">
+                <div class="timeline-dot">
+                    <i class="bx bxs-graduation"></i>
+                </div>
+                <div class="timeline-date">2023 - 2027</div>
+                <div class="edu-card">
+                    <h3 class="edu-degree">B.Tech in Computer Science</h3>
+                    <p class="edu-school">Sir Chhotu Ram Institute of Engineering and Technology, Meerut</p>
+                    <p class="edu-desc">Focused on software engineering, data structures, and algorithms. Built various projects using modern web technologies.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item right">
+                <div class="timeline-dot">
+                    <i class="bx bxs-graduation"></i>
+                </div>
+                <div class="timeline-date">2022 - 2023</div>
+                <div class="edu-card">
+                    <h3 class="edu-degree">12th Grade (Higher Secondary)</h3>
+                    <p class="edu-school">SKIC, Mau</p>
+                    <p class="edu-desc">Science stream with Mathematics, Physics and Computer Science.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item left">
+                <div class="timeline-dot">
+                    <i class="bx bxs-graduation"></i>
+                </div>
+                <div class="timeline-date">2020 - 2021</div>
+                <div class="edu-card">
+                    <h3 class="edu-degree">10th Grade (Secondary)</h3>
+                    <p class="edu-school">SKIC, Mau</p>
+                    <p class="edu-desc">Completed basic schooling with strong fundamentals in Mathematics and Science.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+<section class="contact-section" id="contact">
+    <div class="contact-container">
+        <div class="contact-info">
+            <h2 class="contact-heading">Let's Work <span class="purple-text">Together.</span></h2>
+            <p class="contact-text">Have a project in mind, want to collaborate, or just want to say hello? Feel free to reach out anytime. I am always open to discussing new ideas, opportunities, and web development projects.</p>
+
+            <div class="contact-details">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="bx bx-phone"></i>
+                    </div>
+                    <div>
+                        <span class="contact-label">Phone</span>
+                        <p class="contact-value">+91 7081803560</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="bx bx-envelope"></i>
+                    </div>
+                    <div>
+                        <span class="contact-label">E-Mail</span>
+                        <p class="contact-value">kavitachauhan1209@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="bx bx-map"></i>
+                    </div>
+                    <div>
+                        <span class="contact-label">Location</span>
+                        <p class="contact-value">Meerut , Uttar Pradesh</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <form action="https://api.web3forms.com/submit" method="POST"  class="contact-form">
+            <h3 class="form-title">Contact <span class="purple-text">Me</span></h3>
+
+            <input type="hidden" name="access_key" value="413e4c5d-991c-416b-acd8-4e72bb301c52">
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" id="name" name="name" class="form-input" placeholder="Your Name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" id="email" name="email" class="form-input" placeholder="you@example.com" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="phone" class="form-label">Phone</label>
+                <input type="tel" id="phone" name="phone" class="form-input" placeholder="+91 0000000000">
+            </div>
+
+            <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" name="message" class="form-textarea" rows="4" placeholder="Write your message..." required></textarea>
+            </div>
+
+            <button type="submit" class="form-btn">Send Message</button>
+        </form>
+    </div>
+</section>
+
+
+
+
+<section class="connect-section">
+    <div class="connect-container">
+        <h2 class="connect-title">FIND ME ON</h2>
+        
+        <p class="connect-subtitle">Feel free to <span class="purple-highlight">connect</span> with me</p>
+
+        <div class="social-circles">
+            <a href="https://github.com/Kavita-Codes" class="social-btn" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+                <i class='bx bxl-github'></i>
+            </a>
+            
+            <a href="https://www.linkedin.com/in/kavita9/" class="social-btn" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                <i class='bx bxl-linkedin'></i>
+            </a>
+            
+            <a href="https://leetcode.com/u/kavita-ch/" class="social-btn" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                <i class='bx bx-code-alt'></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+
+<footer class="site-footer" id="footer">
+    <div class="footer-container">
+        <p class="footer-credit">Designed and Developed by <span class="purple-text">Kavita Chauhan</span></p>
+        <p class="footer-copy">Copyright © 2026</p>
+        <div class="footer-socials">
+            <a href="https://github.com/Kavita-Codes" class="footer-link" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+                <i class="bx bxl-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/kavita9/" class="footer-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                <i class="bx bxl-linkedin-square"></i>
+            </a>
+            <a href="https://leetcode.com/u/kavita-ch/" class="footer-link" aria-label="Coding Profile" target="_blank" rel="noopener noreferrer">
+                <i class="bx bx-code-alt"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
