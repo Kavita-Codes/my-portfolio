@@ -18,6 +18,14 @@ themeToggle.addEventListener("click", () => {
     themeToggle.innerHTML = `<i class="bx bx-${isLight ? "moon" : "sun"}" aria-hidden="true"></i>`;
 });
 
+const menuToggle = document.querySelector("#menu-toggle");
+
+document.querySelectorAll("nav a").forEach((link) => {
+    link.addEventListener("click", () => {
+        menuToggle.checked = false;
+    });
+});
+
 
 
 const words = [
